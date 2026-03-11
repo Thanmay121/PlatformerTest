@@ -1,0 +1,17 @@
+# ninja log v6
+6	87	7947830384149510	CMakeFiles/Template.dir/Source.cpp.obj	1a4168695e75d7ae
+17	138	7947821258507963	CMakeFiles/Template.dir/enemyBase.cpp.obj	e01b3b182a82295
+37	225	7944285705707848	CMakeFiles/Template.dir/animPlayer.cpp.obj	49623ed3041ddfb2
+27	123	7947671146151890	CMakeFiles/Template.dir/base.cpp.obj	d0c728ece702333d
+12	138	7947821258457929	CMakeFiles/Template.dir/player.cpp.obj	c1a90fe727842fb8
+88	1839	7947830384968367	Template.exe	bc317d8a92fd7042
+8	329	7947696430498905	CMakeFiles/Template.dir/sfx.cpp.obj	8345a83a8d447fcf
+6	82	7947822222240502	CMakeFiles/Template.dir/camera.cpp.obj	8b99e7e351e209c7
+33	122	7949493863093316	CMakeFiles/Template.dir/sfx.cpp.obj	8345a83a8d447fcf
+28	126	7949493863041725	CMakeFiles/Template.dir/animPlayer.cpp.obj	49623ed3041ddfb2
+14	138	7949493862907730	CMakeFiles/Template.dir/base.cpp.obj	d0c728ece702333d
+6	138	7949493862832292	CMakeFiles/Template.dir/Source.cpp.obj	1a4168695e75d7ae
+19	143	7949493862961499	CMakeFiles/Template.dir/player.cpp.obj	c1a90fe727842fb8
+24	158	7949493863006790	CMakeFiles/Template.dir/enemyBase.cpp.obj	e01b3b182a82295
+38	163	7949493863148477	CMakeFiles/Template.dir/camera.cpp.obj	8b99e7e351e209c7
+163	2588	7949493864396361	Template.exe	f07f49d28dc04857

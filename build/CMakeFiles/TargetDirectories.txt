@@ -1,0 +1,3 @@
+F:/...code/Platformertest/build/CMakeFiles/Template.dir
+F:/...code/Platformertest/build/CMakeFiles/edit_cache.dir
+F:/...code/Platformertest/build/CMakeFiles/rebuild_cache.dir

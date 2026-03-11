@@ -1,0 +1,44 @@
+[
+{
+  "directory": "F:/...code/Platformertest/build",
+  "command": "C:\\PROGRA~2\\MICROS~3\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IF:\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd -IF:/vcpkg/installed/x64-windows/debug/../include /FoCMakeFiles\\Template.dir\\Source.cpp.obj /FdCMakeFiles\\Template.dir\\ /FS -c F:\\...code\\Template\\Template\\Source.cpp",
+  "file": "F:\\...code\\Template\\Template\\Source.cpp",
+  "output": "CMakeFiles\\Template.dir\\Source.cpp.obj"
+},
+{
+  "directory": "F:/...code/Platformertest/build",
+  "command": "C:\\PROGRA~2\\MICROS~3\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IF:\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd -IF:/vcpkg/installed/x64-windows/debug/../include /FoCMakeFiles\\Template.dir\\base.cpp.obj /FdCMakeFiles\\Template.dir\\ /FS -c F:\\...code\\Template\\Template\\base.cpp",
+  "file": "F:\\...code\\Template\\Template\\base.cpp",
+  "output": "CMakeFiles\\Template.dir\\base.cpp.obj"
+},
+{
+  "directory": "F:/...code/Platformertest/build",
+  "command": "C:\\PROGRA~2\\MICROS~3\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IF:\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd -IF:/vcpkg/installed/x64-windows/debug/../include /FoCMakeFiles\\Template.dir\\player.cpp.obj /FdCMakeFiles\\Template.dir\\ /FS -c F:\\...code\\Template\\Template\\player.cpp",
+  "file": "F:\\...code\\Template\\Template\\player.cpp",
+  "output": "CMakeFiles\\Template.dir\\player.cpp.obj"
+},
+{
+  "directory": "F:/...code/Platformertest/build",
+  "command": "C:\\PROGRA~2\\MICROS~3\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IF:\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd -IF:/vcpkg/installed/x64-windows/debug/../include /FoCMakeFiles\\Template.dir\\enemyBase.cpp.obj /FdCMakeFiles\\Template.dir\\ /FS -c F:\\...code\\Template\\Template\\enemyBase.cpp",
+  "file": "F:\\...code\\Template\\Template\\enemyBase.cpp",
+  "output": "CMakeFiles\\Template.dir\\enemyBase.cpp.obj"
+},
+{
+  "directory": "F:/...code/Platformertest/build",
+  "command": "C:\\PROGRA~2\\MICROS~3\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IF:\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd -IF:/vcpkg/installed/x64-windows/debug/../include /FoCMakeFiles\\Template.dir\\animPlayer.cpp.obj /FdCMakeFiles\\Template.dir\\ /FS -c F:\\...code\\Template\\Template\\animPlayer.cpp",
+  "file": "F:\\...code\\Template\\Template\\animPlayer.cpp",
+  "output": "CMakeFiles\\Template.dir\\animPlayer.cpp.obj"
+},
+{
+  "directory": "F:/...code/Platformertest/build",
+  "command": "C:\\PROGRA~2\\MICROS~3\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IF:\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd -IF:/vcpkg/installed/x64-windows/debug/../include /FoCMakeFiles\\Template.dir\\sfx.cpp.obj /FdCMakeFiles\\Template.dir\\ /FS -c F:\\...code\\Template\\Template\\sfx.cpp",
+  "file": "F:\\...code\\Template\\Template\\sfx.cpp",
+  "output": "CMakeFiles\\Template.dir\\sfx.cpp.obj"
+},
+{
+  "directory": "F:/...code/Platformertest/build",
+  "command": "C:\\PROGRA~2\\MICROS~3\\18\\BUILDT~1\\VC\\Tools\\MSVC\\1450~1.357\\bin\\Hostx64\\x64\\cl.exe  /nologo /TP -external:IF:\\vcpkg\\installed\\x64-windows\\include -external:W0 /DWIN32 /D_WINDOWS /GR /EHsc /Zi /Ob0 /Od /RTC1 -std:c++17 -MDd -IF:/vcpkg/installed/x64-windows/debug/../include /FoCMakeFiles\\Template.dir\\camera.cpp.obj /FdCMakeFiles\\Template.dir\\ /FS -c F:\\...code\\Template\\Template\\camera.cpp",
+  "file": "F:\\...code\\Template\\Template\\camera.cpp",
+  "output": "CMakeFiles\\Template.dir\\camera.cpp.obj"
+}
+]
