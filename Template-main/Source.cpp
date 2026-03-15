@@ -4,6 +4,7 @@
 #include"sfx.hpp"
 #include "camera.hpp"
 #include "maps.hpp"
+#include "enemybase.hpp"
 int main()
 {
 	CAMERA camsys;
@@ -16,6 +17,10 @@ int main()
 	Texture2D playerTexture = LoadTexture("Warrior\\Warrior_Idle.png");
 	Sound bg1 = LoadSound("file_example_WAV_1MG.wav");
 	Player player=Player(playerTexture, 8, 1, {0,0}, 250,bg1);
+	enemyBase enemy = enemyBase(playerTexture, 8, 1, {400,200}, 250);
+
+	Texture2D running = LoadTexture("Warrior\\Warrior_Run.png");
+	player.runningTexture = running;																								
 	int j=1;
 	//-------------------------LOAD LEVEL-------------------------------------
 	auto map = loadcsv("maps\\testtilemap.csv");

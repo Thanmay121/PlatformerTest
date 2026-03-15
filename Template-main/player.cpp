@@ -67,6 +67,7 @@ void Player::updateState()
 		//animPlayer.setTexture(idleTexture, frameCount, animTime);
 		break;
 	case PlayerState::RUNNING:
+	    animPlayer.setTexture(runningTexture,6,0.2);
 		break;
 	case PlayerState::JUMPING:
 		break;

@@ -27,4 +27,5 @@ public:
 	void update() override;
 	void updateState();
 	void draw() override;
+	void lockon(Player &player);
 };

@@ -21,8 +21,8 @@ private:
 	Sound s;
 	SOUND soundsys;
 	Texture2D idleTexture;
-	Texture2D runningTexture;
 public:
+  	Texture2D runningTexture;
 	Player(Texture2D tex, int frameCount, float animTime, Vector2 pos, float speed,Sound s);
 	void update() override;//Update Player's stuff
 	void updateState();//Updates state of the player

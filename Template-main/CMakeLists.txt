@@ -27,6 +27,9 @@ add_executable(Template
     camera.cpp
     collosion.hpp
     collosion.cpp
+    maps.hpp
+    enemyBase.cpp
+    enemybase.hpp
 )
 
 target_link_libraries(Template PRIVATE raylib)
@@ -37,14 +40,14 @@ endif()
 
 add_custom_command(TARGET Template POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E copy_directory
-    "${CMAKE_SOURCE_DIR}/Warrior" "$<TARGET_FILE_DIR:Template>/Warrior"
+    "${CMAKE_SOURCE_DIR}/Warrior" "$<TARGET_FILE_DIR:Template-main>/Warrior"
 )
 # Copy maps folder
 add_custom_command(TARGET Template POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E copy_directory
-    "${CMAKE_SOURCE_DIR}/maps" "$<TARGET_FILE_DIR:Template>/maps")
+    "${CMAKE_SOURCE_DIR}/maps" "$<TARGET_FILE_DIR:Template-main>/maps")
 
 # Copy wav file
 add_custom_command(TARGET Template POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E copy
-    "${CMAKE_SOURCE_DIR}/file_example_WAV_1MG.wav" "$<TARGET_FILE_DIR:Template>/file_example_WAV_1MG.wav")
+    "${CMAKE_SOURCE_DIR}/file_example_WAV_1MG.wav" "$<TARGET_FILE_DIR:Template-main>/file_example_WAV_1MG.wav")
